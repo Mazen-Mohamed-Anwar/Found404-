@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT CLUB</title>
+<link rel="icon" sizes="32x32" type="image/png" href="src/gallery/p26.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+
+
+  <script>
+
+</script>
+
+
+<style>
+.slider-wrapper{
+    position:relative;
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    overflow:visible;
+}
+
+.slider-track{
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px; 
+  margin-bottom: 5px;
+}
+
+.slide{
+    flex:0 0 30%;
+    margin:0 12px;
+    transition:all 0.5s ease;
+}
+
+.slide img{
+    width:100%;
+    height:320px;
+    border-radius:20px;
+}
+
+
+.slide.active{
+
+    z-index:2; 
+  width: 320px;
+  filter: none;
+  opacity: 1;
+  transform: scale(1.20);
+}
+
+.slide.side{
+    transform:scale(0.9); 
+  width: 260px;
+  filter: blur(2px);
+  opacity: 0.6;
+}
+
+
+@keyframes slideUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.slide-up {
+  animation: slideUp 1s ease-out forwards;
+}
+  .blinking-cursor {
+    display: inline-block;
+    width: 1px;
+    background-color: white;
+    opacity: 0;
+    margin-left: 2px;
+  }
+
+  @keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+  }
+  .section-divider {
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #00bcd4,
+    transparent
+  );
+}
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-card {
+  background: rgba(255, 255, 255, 0.214);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  width: 420px;
+  border: 1px solid rgb(0, 247, 255);
+  text-align: center;
+  animation: pop 0.3s ease;
+}
+
+.close-btn {
+  margin-top: 20px;
+  padding: 8px 16px;
+  background-color: #75c1e4;
+  border: none;
+  color: aliceblue;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 90px;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+  
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  color: #000;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .twitter:hover,
+.wrapper .twitter:hover .tooltip::before {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+    .wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 90px;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+  
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  color: #000;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .twitter:hover,
+.wrapper .twitter:hover .tooltip::before {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+  .blinking-cursor {
+    display: inline-block;
+    width: 1px;
+    background-color: white;
+    opacity: 0;
+    margin-left: 2px;
+  }
+
+  @keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+  }
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-up {
+    opacity: 0; 
+    animation: fadeUp 0.9s ease-out forwards;
+  }
+  @keyframes slideUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.slide-up {
+  animation: slideUp 1s ease-out forwards;
+}
+</style>
+</head>
+<body class="overflow-x-hidden   bg-[#111111]">
+    
+
+
+
+
+<section
+  class="relative h-[600px] pt-24 bg-gradient-to-t rounded-t-2xl
+         md:m-10 mx-4 md:mt-24 mt-16 md:mb-0
+         slide-up"
+>
+<div class="w-full h-full   absolute inset-0  bg-gradient-to-t rounded-2xl   from-black-50%  to-cyan-950  ">
+    <img src="./image/bg-it.jpeg" class="w-full h-full  absolute inset-0 opacity-30 rounded-2xl ">
+ <div class="md:t-2  ">       
+ 
+<div class="relative z-10 flex flex-col-reverse md:flex-row md:my-36 mx-2 mb-48   my-36 justify-center items-center ">
+     <div class="md:w-3/4  " >
+
+      
+    <h1 class="m-16 text-5xl  md:text-5xl font-extrabold  text-center  text-[#F5E6C8]  drop-shadow-2xl  border-black  " style="text-shadow: 0 6px 20px rgba(0,0,0,0.6);   ">
+      WELCOME | IT CLUB <span>Starts Here</span> 
+    </h1>
+      <p class="mt-5 text-xl font-semibold text-[#E5E7EB]   text-center leading-relaxed ">
+       IT CLUB is a community for tech enthusiasts, aiming to nurture creative developers and designers in an engaging learning environment.
+
+
+      </p>
+
+
+    </div>
+
+</div>
+ 
+ </div>
+
+  
+</div>
+
+
+
+</section>
+ 
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 px-5 py-2 md:py-0 ">
+
+
+    <div class="flex items-center justify-between">
+
+      <button id="menu-btn" class="md:hidden text-white text-3xl">
+        ☰
+      </button>
+
+      <div class="flex items-center">
+
+ 
+  <div class="absolute  left-1/2 -translate-x-1/2 md:static md:mt-0 md:translate-x-0">
+    <img src="p2.png" alt="logo" class="w-12 h-12 md:w-[70px] md:h-[75px] object-contain"/>
+  </div>
+
+  
+  <div class="hidden md:flex ml-2 space-x-9 items-center">
+
+    <a href="index.html" class="hover:text-slate-400 text-gray-300 ">Home</a>
+
+    
+<div class="relative group inline-block">
+  <button class="px-4 py-2  text-white rounded-lg">
+    Clubs
+     <span>⮟</span>
+  </button>
+
+  <div class="
+    absolute left-0 top-full 
+    hidden 
+    group-hover:block 
+    hover:block
+    bg-white text-black 
+    w-48 p-3 rounded-xl shadow-xl
+  ">
+    <a href="IT_Club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black  ">IT Club</a>
+    <a href="e-club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black ">E_Club</a>
+    <a href="MT_Club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black ">MT_Club</a>
+  </div>
+</div>
+<a href="Trips.html" class="hover:text-slate-400 text-white ">Trips</a>
+    <a href="Events.html" class="hover:text-slate-400 text-white">Events</a>
+     <a href="Competition.html" class="hover:text-slate-400 text-white">Competition</a>
+    <a href="About_us.html" class="hover:text-slate-400 text-white">About us</a>
+  
+  </div>
+</div>
+
+
+       
+     
+      <div class="flex items-center space-x-4">
+
+        
+        <div class="hidden md:flex relative">
+          <input type="text" placeholder="Search or jump to..."class="w-[320px] h-8 bg-[#1f291750] text-white placeholder-gray-400 rounded-md pl-10 pr-12 py-2 border border-gray-200 focus:border-gray-500 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          />
+
+          <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
+               width="18" height="18" fill="currentColor"
+               viewBox="0 0 24 24">
+            <path d="M10 2a8 8 0 105.293 14.293l4.707 4.707
+                     1.414-1.414-4.707-4.707A8 8 0 0010 2z"/>
+          </svg>
+
+          <span class="absolute right-3 top-1/2 -translate-y-1/2
+                       border border-gray-500 text-gray-400 text-sm
+                       px-2 rounded">
+            /
+          </span>
+        </div>
+
+       
+        <a href="#"
+           class="text-sm text-gray-300 h-8 px-4 flex items-center justify-center
+          md:mt-0
+           md:border-0
+                  border border-white rounded-md hover:text-slate-400 
+                  hover:border-slate-400 transition">
+          Sign in
+        </a>
+
+        <a href="#"
+           class="hidden md:flex text-sm h-8 px-3 items-center justify-center 
+                  rounded-md border border-white hover:text-slate-400 text-gray-300 
+                  hover:border-slate-400">
+          Sign up
+        </a>
+
+      </div>
+    </div>
+
+    
+    <div id="mobile-menu"class="hidden md:hidden flex flex-col bg-[#1f1f40] mt-7 p-4 rounded-md space-y-3">
+      <a href="index.html" class="hover:text-slate-400 text-white">Home</a>
+      
+      <a href="IT_Club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black  ">IT Club</a>
+    <a href="e-club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black ">E_Club</a>
+    <a href="MT_Club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black ">MT_Club</a>
+    
+<a href="Trips.html" class="hover:text-slate-400 text-white">Trips</a>
+    <a href="Events.html" class="hover:text-slate-400 text-white ">Events</a>
+     <a href="Competition.html" class="hover:text-slate-400 text-white">Competition</a>
+    <a href="About_us.html" class="hover:text-slate-400 text-white">About us</a>
+  
+      <hr class="border-gray-400">
+
+      <a href="#" class="hover:text-slate-400">Sign up</a>
+    </div>
+
+
+</nav>
+    
+
+
+
+
+
+
+  <div class="max-w-9xl mx-auto px-6 py-12">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-10 p-10 bg-zinc-900/50 backdrop-blur-xl rounded-[2.5rem] border border-white/10 shadow-2xl">
+      
+      <div class="flex flex-col items-center justify-center space-y-2 group">
+        <span class="text-3xl md:text-6xl font-black text-blue-500 tracking-tighter transition-transform group-hover:scale-110 duration-300">+631</span>
+        <span class="text-white text-[10px] md:text-2xl font-bold ">Active Members</span>
+      </div>
+
+      <div class="flex flex-col items-center justify-center space-y-2 border-l border-white/10 group">
+        <span class="text-3xl md:text-6xl font-black text-white tracking-tighter transition-transform group-hover:scale-110 duration-300">+12</span>
+        <span class="text-white text-[10px] md:text-2xl  font-bold ">Tech Seminars</span>
+      </div>
+
+      <div class="flex flex-col items-center justify-center space-y-2 border-l border-white/10 group">
+        <span class="text-3xl md:text-6xl font-black text-blue-500 tracking-tighter transition-transform group-hover:scale-110 duration-300">+40</span>
+        <span class="text-white text-[10px] md:text-2xl  font-bold ">Workshop Hours</span>
+      </div>
+
+      <div class="flex flex-col items-center justify-center space-y-2 border-l border-white/10 group">
+        <span class="text-3xl md:text-6xl font-black text-white tracking-tighter transition-transform group-hover:scale-110 duration-300">+10</span>
+        <span class="text-white text-[10px] md:text-2xl font-bold">Startup Projects</span>
+      </div>
+
+    </div>
+</div>
+
+
+
+
+
+
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 p-10 bg-[#09090b] min-h-[400px]">
+
+  <div class="relative group overflow-hidden rounded-[2rem] bg-zinc-900 border border-white/5 p-1">
+    <div class="absolute inset-0 bg-gradient-to-br from-blue-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+    <div class="relative p-8 h-full flex flex-col justify-between z-10">
+      <div>
+        <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-900/40">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+        </div>
+        <h3 class="text-2xl font-bold text-white mb-4">Our Vision</h3>
+        <p class="text-gray-400 leading-relaxed text-sm">
+          Empowering the next generation of tech leaders at Borg El Arab Technological University through hands-on experience and innovation.
+        </p>
+      </div>
+      <div class="mt-6 flex items-center text-blue-500 font-bold text-xs tracking-widest uppercase">
+        Innovation First
+      </div>
+    </div>
+  </div>
+
+  <div class="relative group overflow-hidden rounded-[2rem] bg-zinc-900 border border-white/5 p-1">
+    <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+    <div class="relative p-8 h-full flex flex-col justify-between z-10">
+      <div>
+        <div class="w-12 h-12 bg-cyan-600 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-cyan-900/40">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+        </div>
+        <h3 class="text-2xl font-bold text-white mb-4">Nile Pioneers</h3>
+        <p class="text-gray-400 leading-relaxed text-sm">
+          Collaborating with major institutions like Banque du Caire to provide seminars that bridge the gap between academic study and the tech market.
+        </p>
+      </div>
+      <div class="mt-6 flex items-center text-cyan-500 font-bold text-xs tracking-widest uppercase">
+        Real-World Impact
+      </div>
+    </div>
+  </div>
+
+  <div class="relative group overflow-hidden rounded-[2rem] bg-zinc-900 border border-white/5 p-1">
+    <div class="absolute inset-0 bg-gradient-to-br from-indigo-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+    <div class="relative p-8 h-full flex flex-col justify-between z-10">
+      <div>
+        <div class="w-12 h-12 bg-indigo-600 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-indigo-900/40">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+        </div>
+        <h3 class="text-2xl font-bold text-white mb-4">Technical Track</h3>
+        <p class="text-gray-400 leading-relaxed text-sm">
+          From Web Development to AI, our specialized committees (IT, RD, SM) work together to build complex projects and share expert insights.
+        </p>
+      </div>
+      <div class="mt-6 flex items-center text-indigo-500 font-bold text-xs tracking-widest uppercase">
+        Master Your Craft
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+
+  <div class="section-divider"></div>
+  <h2 class="text-center text-5xl my-4 text-[#ffd788] font-extrabold">Under the Leadership of</h2>
+  <div class="section-divider"></div>
+<section class="pt-10 ">
+  <div class="max-w-6xl mx-auto px-6">
+<div
+  class="flex flex-col lg:flex-row items-center justify-between gap-10
+         border border-[#942114] rounded-2xl p-10
+         bg-[#1b2127]
+         shadow-[0_0_25px_rgba(147,197,253,0.3)]">
+
+      <!-- Text -->
+      <div class="lg:w-2/3 text-white">
+        <h4 class="text-[#ed4646] text-3xl font-semibold mb-2">
+          Under the Supervision of
+        </h4>
+
+        <h2 class="text-3xl font-bold mb-4">
+          Prof. Dr. Mohamed Morsi El-Gohary
+        </h2>
+
+        <p class="text-gray-300 leading-relaxed max-w-2xl">
+        The Dean of the Faculty plays an important role in guiding the college and supporting students and staff. His leadership helps create a positive learning environment and encourages growth and innovation.
+        </p>
+      </div>
+
+      <div class="lg:w-1/3 flex justify-center">
+        <div class="w-56 h-56 rounded-2xl overflow-hidden border border-gray-600 shadow-lg">
+          <img
+            src="./image/owner.jpeg"
+            alt="Supervisor"
+            class="w-auto h-auto object-contain"
+          />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="py-20 ">
+  <div class="max-w-6xl mx-auto px-6">
+<div
+  class="flex flex-col lg:flex-row items-center justify-between gap-10
+         border border-[#942114] rounded-2xl p-10
+         bg-[#1b2127]
+         shadow-[0_0_25px_rgba(147,197,253,0.3)]">
+
+      <div class="lg:w-2/3 text-white">
+        <h4 class="text-[#ed4646] text-3xl font-semibold mb-2">
+          Executive Director of the IT Club
+        </h4>
+
+        <h2 class="text-3xl font-bold mb-4">
+          Prof. Dr. Osama Al-Nahhas
+        </h2>
+
+        <p class="text-gray-300 leading-relaxed max-w-2xl">
+      The Head of the IT Department leads the club’s technical direction and supports members in developing their skills and innovation.
+        </p>
+      </div>
+
+      <div class="lg:w-1/3 flex justify-center">
+        <div class="w-56 h-56 rounded-2xl overflow-hidden border border-gray-600 shadow-lg">
+          <img
+            src="./image/ooo.jpg"
+            alt="Supervisor"
+            class="w-full h-full object-cover"
+          />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<div class="section-divider"></div>
+<div class="sticky top-0 bg-black py-5 flex justify-center items-center shadow-lg">
+  <h1 class="text-[#ffd788] text-5xl font-extrabold tracking-tight">
+    Explore Our Specialized Committees
+  </h1>
+</div>
+<div class="section-divider"></div>
+
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10 p-10 bg-gray-900 min-h-screen">
+
+  <div class="mx-auto h-full flex flex-col bg-[#2d3238] rounded-l-2xl overflow-hidden shadow-2xl border border-gray-700
+            transition-all duration-500 ease-out
+            hover:-translate-y-3 hover:scale-[1.03]
+            hover:shadow-blue-500/30">
+
+
+
+    <div class="relative h-48 w-full bg-cover bg-center" style="background-image: url('image/hr.jpg');">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#2d3238] via-transparent to-black/40"></div>
+      <div class="absolute bottom-4 left-4 flex items-baseline gap-2">
+        <h2 class="text-white text-2xl font-bold">HR</h2>
+        <span class="text-gray-300 text-sm font-medium">Human Resources</span>
+      </div>
+    </div>
+
+    <div class="p-5 space-y-4 flex-1 flex flex-col">
+      <h3 class="text-white text-lg font-semibold tracking-wide">People & Talent Management</h3>
+      <p class="text-gray-400 text-sm leading-relaxed">
+        Recruiting new talents, managing team dynamics, and ensuring a productive environment for all members.
+      </p>
+      <div class="flex justify-end pt-2 mt-auto">
+        <button id="openFormBtn1" class="openBtn relative overflow-hidden bg-gradient-to-r from-blue-600 to-blue-800 text-white px-8 py-2 rounded-xl font-bold transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-xl">
+  <span class="relative z-10">Join Us</span>
+  <span class="absolute inset-0 bg-white/10 translate-x-[-100%] hover:translate-x-0 transition-transform duration-500"></span>
+</button>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="mx-auto h-full flex flex-col bg-[#2d3238]  overflow-hidden shadow-2xl border border-gray-700
+            transition-all duration-500 ease-out
+            hover:-translate-y-3 hover:scale-[1.03]
+            hover:shadow-blue-500/30">
+
+    <div class="relative h-48 w-full bg-cover bg-center" style="background-image: url('image/oc.jpg');">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#2d3238] via-transparent to-black/40"></div>
+      <div class="absolute bottom-4 left-4 flex items-baseline gap-2">
+        <h2 class="text-white text-2xl font-bold">OC</h2>
+        <span class="text-gray-300 text-sm font-medium">Operations Committee</span>
+      </div>
+    </div>
+
+    <div class="p-5 space-y-4 flex-1 flex flex-col">
+      <h3 class="text-white text-lg font-semibold tracking-wide">Logistics & Event Planning</h3>
+      <p class="text-gray-400 text-sm leading-relaxed">
+        The backbone of our events, responsible for ground operations, venue setup, and seamless execution.
+      </p>
+      <div class="flex justify-end pt-2 mt-auto">
+      <button id="openFormBtn2" class="openBtn relative overflow-hidden bg-gradient-to-r from-blue-600 to-blue-800 text-white px-8 py-2 rounded-xl font-bold transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-xl">
+  <span class="relative z-10">Join Us</span>
+  <span class="absolute inset-0 bg-white/10 translate-x-[-100%] hover:translate-x-0 transition-transform duration-500"></span>
+</button>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="mx-auto h-full flex flex-col bg-[#2d3238] rounded-r-2xl overflow-hidden shadow-2xl border border-gray-700
+            transition-all duration-500 ease-out
+            hover:-translate-y-3 hover:scale-[1.03]
+            hover:shadow-blue-500/30">
+
+
+    <div class="relative h-48 w-full bg-cover bg-center" style="background-image: url('image/it.jpg');">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#2d3238] via-transparent to-black/40"></div>
+      <div class="absolute bottom-4 left-4 flex items-baseline gap-2">
+        <h2 class="text-white text-2xl font-bold">IT</h2>
+        <span class="text-gray-300 text-sm font-medium">Information Technology</span>
+      </div>
+    </div>
+
+    <div class="p-5 space-y-4 flex-1 flex flex-col">
+      <h3 class="text-white text-lg font-semibold tracking-wide">Software & Web Development</h3>
+      <p class="text-gray-400 text-sm leading-relaxed">
+        Building our digital presence, developing web applications, and providing technical infrastructure.
+      </p>
+      <div class="flex justify-end pt-2 mt-auto">
+   <button id="openFormBtn3" class="openBtn relative overflow-hidden bg-gradient-to-r from-blue-600 to-blue-800 text-white px-8 py-2 rounded-xl font-bold transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-xl">
+  <span class="relative z-10">Join Us</span>
+  <span class="absolute inset-0 bg-white/10 translate-x-[-100%] hover:translate-x-0 transition-transform duration-500"></span>
+</button>
+
+      </div>
+    </div>
+  </div>
+
+ <div class="mx-auto h-full flex flex-col bg-[#2d3238] rounded-l-2xl overflow-hidden shadow-2xl border border-gray-700
+            transition-all duration-500 ease-out
+            hover:-translate-y-3 hover:scale-[1.03]
+            hover:shadow-blue-500/30">
+
+    <div class="relative h-48 w-full bg-cover bg-center" style="background-image: url('image/pr.jpg');">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#2d3238] via-transparent to-black/40"></div>
+      <div class="absolute bottom-4 left-4 flex items-baseline gap-2">
+        <h2 class="text-white text-2xl font-bold">PR</h2>
+        <span class="text-gray-300 text-sm font-medium">Public Relations</span>
+      </div>
+    </div>
+
+    <div class="p-5 space-y-4 flex-1 flex flex-col">
+      <h3 class="text-white text-lg font-semibold tracking-wide">Outreach & Partnerships</h3>
+      <p class="text-gray-400 text-sm leading-relaxed">
+        Building bridges with sponsors, handling external communications, and representing the club officially.
+      </p>
+      <div class="flex justify-end pt-2 mt-auto">
+  <button id="openFormBtn4" class="openBtn relative overflow-hidden bg-gradient-to-r from-blue-600 to-blue-800 text-white px-8 py-2 rounded-xl font-bold transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-xl">
+  <span class="relative z-10">Join Us</span>
+  <span class="absolute inset-0 bg-white/10 translate-x-[-100%] hover:translate-x-0 transition-transform duration-500"></span>
+</button>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="mx-auto h-full flex flex-col bg-[#2d3238]  overflow-hidden shadow-2xl border border-gray-700
+            transition-all duration-500 ease-out
+            hover:-translate-y-3 hover:scale-[1.03]
+            hover:shadow-blue-500/30">
+
+
+    <div class="relative h-48 w-full bg-cover bg-center" style="background-image: url('image/rd.jpg');">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#2d3238] via-transparent to-black/40"></div>
+      <div class="absolute bottom-4 left-4 flex items-baseline gap-2">
+        <h2 class="text-white text-2xl font-bold">RD</h2>
+        <span class="text-gray-300 text-sm font-medium">Research Development</span>
+      </div>
+    </div>
+
+    <div class="p-5 space-y-4 flex-1 flex flex-col">
+      <h3 class="text-white text-lg font-semibold tracking-wide">Innovation & Technical Research</h3>
+      <p class="text-gray-400 text-sm leading-relaxed">
+        Exploring the latest tech trends and designing the educational curriculum for our workshops.
+      </p>
+      <div class="flex justify-end pt-2 mt-auto">
+        <button id="openFormBtn5" class="openBtn relative overflow-hidden bg-gradient-to-r from-blue-600 to-blue-800 text-white px-8 py-2 rounded-xl font-bold transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-xl">
+  <span class="relative z-10">Join Us</span>
+  <span class="absolute inset-0 bg-white/10 translate-x-[-100%] hover:translate-x-0 transition-transform duration-500"></span>
+</button>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="mx-auto h-full flex flex-col bg-[#2d3238] rounded-r-2xl overflow-hidden shadow-2xl border border-gray-700
+            transition-all duration-500 ease-out
+            hover:-translate-y-3 hover:scale-[1.03]
+            hover:shadow-blue-500/30">
+
+
+    <div class="relative h-48 w-full bg-cover bg-center" style="background-image: url('image/sm.jpg');">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#2d3238] via-transparent to-black/40"></div>
+      <div class="absolute bottom-4 left-4 flex items-baseline gap-2">
+        <h2 class="text-white text-2xl font-bold">SM</h2>
+        <span class="text-gray-300 text-sm font-medium">Social Media</span>
+      </div>
+    </div>
+
+    <div class="p-5 space-y-4 flex-1 flex flex-col">
+      <h3 class="text-white text-lg font-semibold tracking-wide">Digital Marketing & Content</h3>
+      <p class="text-gray-400 text-sm leading-relaxed">
+        Managing our online platforms, creating engaging content, and growing our community presence.
+      </p>
+      <div class="flex justify-end pt-2 mt-auto">
+        <button id="openFormBtn6" class="openBtn relative overflow-hidden bg-gradient-to-r from-blue-600 to-blue-800 text-white px-8 py-2 rounded-xl font-bold transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-xl">
+  <span class="relative z-10">Join Us</span>
+  <span class="absolute inset-0 bg-white/10 translate-x-[-100%] hover:translate-x-0 transition-transform duration-500"></span>
+</button>
+
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div id="blurBg" class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden z-40"></div>
+
+<div id="popup" class="fixed inset-0 flex flex-col items-center justify-center hidden z-50 overflow-y-auto p-4">
+    <div class="flex flex-col md:flex-row rounded-3xl shadow-2xl w-full max-w-4xl h-auto md:h-[80vh] overflow-hidden">
+        
+        <div class="md:w-[45%] w-full relative min-h-[300px] flex flex-col justify-end  items-center text-gray-300 p-8">
+            <div class="absolute inset-0 z-0">
+                <img src="image/im16.png" alt="background" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/40"></div>
+            </div>
+
+            <div class="relative z-10 text-center">
+                <h1 class="md:text-5xl text-3xl font-bold mb-5 drop-shadow-lg">Hello</h1>
+                <p class="text-base font-medium drop-shadow-md">
+                    Register now to attend our seminars and benefit from expert insights!
+                </p>
+            </div>
+        </div>
+
+        <div class="md:w-[55%] w-full bg-zinc-900 p-8 md:p-12 flex flex-col justify-center">
+            <form id="registrationForm" class="space-y-5">
+                <div>
+                    <label class="block text-white text-sm font-semibold mb-2 ml-1">Full Name</label>
+                    <input type="text" class="w-full h-[45px] px-4 rounded-xl bg-gray-100 focus:ring-2 focus:ring-blue-500 outline-none transition-all" placeholder="Enter your full name">
+                </div>
+                <div>
+                    <label class="block text-white text-sm font-semibold mb-2 ml-1">Academic Year</label>
+                    <input type="text" class="w-full h-[45px] px-4 rounded-xl bg-gray-100 focus:ring-2 focus:ring-blue-500 outline-none transition-all" placeholder="e.g., Second Year">
+                </div>
+                <div>
+                    <label class="block text-white text-sm font-semibold mb-2 ml-1">Academic Code</label>
+                    <input type="text" class="w-full h-[45px] px-4 rounded-xl bg-gray-100 focus:ring-2 focus:ring-blue-500 outline-none transition-all" placeholder="Enter your academic code">
+                </div>
+                <div>
+                    <label class="block text-white text-sm font-semibold mb-2 ml-1">Email</label>
+                    <input type="email" class="w-full h-[45px] px-4 rounded-xl bg-gray-100 focus:ring-2 focus:ring-blue-500 outline-none transition-all" placeholder="Enter your email address">
+                </div>
+
+                <div class="flex justify-end pt-4">
+                    <button type="button" id="closeBtn" class="px-12 py-3 bg-red-500 text-white rounded-xl hover:bg-red-600 hover:scale-105 active:scale-95 transition-all font-bold shadow-lg">
+                        Send
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<div class="section-divider"></div>
+  <h2 class="m-10   text-center text-7xl font-extrabold text-[#ffd788]">Our Events & Activities</h2>
+  <div class="slider-wrapper">
+
+
+    <div class="slider-track" id="track">
+        <div class="slide"><img src="image/im5.jpeg"></div>
+        <div class="slide"><img src="image/im6.jpeg"></div>
+        <div class="slide"><img src="image/im7.jpeg"></div>
+        <div class="slide"><img src="image/im8.jpg"></div>
+        <div class="slide"><img src="image/im9.jpg"></div>
+        <div class="slide"><img src="image/im10.jpg"></div>
+        <div class="slide"><img src="image/im11.jpg"></div>
+        <div class="slide"><img src="image/im12.jpg"></div>
+        <div class="slide"><img src="image/im13.jpg"></div>
+        <div class="slide"><img src="image/im14.jpg"></div>
+    </div>
+
+</div>
+<footer class="bg-[#0d1117]/90 border-t-8 border-t-zinc-300 backdrop-blur-sm text-white py-8 ">
+
+
+<div class=" mx-auto flex flex-col  items-center  md:mb-8 md:flex-row text-white  px-10 py-1 ">
+
+  <div class=" flex flex-col items-center justify-between ">
+    
+    <div  class="flex flex-row items-center justify-between " >
+    <img src="./image/p2.png" alt="logo" class="w-[75px] h-[75px] md:w-[100px] md:h-[100px] object-contain"/>
+    <h1 class="text-3xl md:text-4xl font-bold ">Found <span class="text-red-600 hover:text-yellow-300">404!</span></h1>
+  </div>
+ 
+  
+  </div>
+  <div class="flex justify-center fle items-center md:mt-0 mt-5 w-full space-x-8 md:space-x-32 md:w-[60%]" >
+<div class="flex flex-col  space-y-8">
+
+   <a href="index.html" class="text-md text-center text-gray-400 hover:text-yellow-300">Home</a>
+   <a href="IT_Club.html" class="text-md text-center text-gray-400 hover:text-yellow-300">IT Club</a>
+
+</div>
+
+<div class="flex flex-col space-y-8">
+
+  <a href="e-club.html" class="text-md text-center text-gray-400 hover:text-yellow-300">E-Club</a>
+    <a href="MT_Club.html" class="text-md text-center text-gray-400 hover:text-yellow-300">MT Club</a>
+
+</div>
+
+<div class="flex flex-col space-y-8">
+
+   <a href="Events.html" class="text-md text-center text-gray-400 hover:text-yellow-300">Event</a>
+  <a href="Trips.html" class="text-md text-center text-gray-400 hover:text-yellow-300">Trips</a>
+
+  
+  </div>
+
+  <div class="flex flex-col space-y-8">
+
+
+   <a href="Competition.html" class="text-md text-center text-gray-400 hover:text-yellow-300">Competition</a>
+    <a href="About_us.html" class="text-md text-center text-gray-400 hover:text-yellow-300">About us</a>
+  
+  </div>
+    
+  </div>
+
+
+
+ 
+ <div class="flex flex-col items-center mt-8 justify-center space-y-8">
+<ul class="wrapper">
+  <li class="icon facebook">
+    <a href="https://facebook.com/yourpage" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 320 512" height="1.2em" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path>
+      </svg>
+    </a>
+  </li>
+
+  <li class="icon twitter">
+    <a href="https://twitter.com/yourhandle" target="_blank" rel="noopener noreferrer">
+      <svg height="1.8em" fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+        <path d="M42,12.429c-1.323,0.586-2.746,0.977-4.247,1.162c1.526-0.906,2.7-2.351,3.251-4.058c-1.428,0.837-3.01,1.452-4.693,1.776C34.967,9.884,33.05,9,30.926,9c-4.08,0-7.387,3.278-7.387,7.32c0,0.572,0.067,1.129,0.193,1.67c-6.138-0.308-11.582-3.226-15.224-7.654c-0.64,1.082-1,2.349-1,3.686c0,2.541,1.301,4.778,3.285,6.096c-1.211-0.037-2.351-0.374-3.349-0.914c0,0.022,0,0.055,0,0.086c0,3.551,2.547,6.508,5.923,7.181c-0.617,0.169-1.269,0.263-1.941,0.263c-0.477,0-0.942-0.054-1.392-0.135c0.94,2.902,3.667,5.023,6.898,5.086c-2.528,1.96-5.712,3.134-9.174,3.134c-0.598,0-1.183-0.034-1.761-0.104C9.268,36.786,13.152,38,17.321,38c13.585,0,21.017-11.156,21.017-20.834c0-0.317-0.01-0.633-0.025-0.945C39.763,15.197,41.013,13.905,42,12.429"></path>
+      </svg>
+    </a>
+  </li>
+
+  <li class="icon instagram">
+    <a href="https://batechu.com/blog" target="_blank" rel="noopener noreferrer">
+      <svg xmlns="http://www.w3.org/2000/svg" height="1.2em" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+        <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+      </svg>
+    </a>
+  </li>
+</ul>
+
+
+  </div>
+  
+
+
+
+</div>
+
+
+
+
+  <div class="container mx-auto  text-center text-gray-400">
+    <p class="text-sm md:text-lg"> 2026 Borg Al Arab Technological University. All rights reserved.</p>
+  </div>
+</footer>
+
+<style>
+  .blinking-cursor {
+    display: inline-block;
+    width: 1px;
+    background-color: white;
+    opacity: 0;
+    margin-left: 2px;
+  }
+
+  @keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+  }
+</style>
+
+
+
+
+
+
+
+<script>
+    tailwind.config = {
+    theme: {
+      extend: {
+        keyframes: {
+          fadeDown: {
+            '0%': { opacity: '0', transform: 'translateY(-40px)' },
+            '100%': { opacity: '1', transform: 'translateY(0)' },
+          }
+        },
+        animation: {
+          fadeDown: 'fadeDown 3s ease-out',
+        }
+      }
+    }
+  }
+  const slides = document.querySelectorAll('.slide');
+const track = document.getElementById('track');
+let indeex = 2; // middle
+
+function update(){
+    slides.forEach((s,i)=>{
+        s.classList.remove('active','side');
+        if(i === indeex){
+            s.classList.add('active');
+        } else {
+            s.classList.add('side');
+        }
+    });
+
+    const slideWidth = slides[indeex].offsetWidth + 30;
+    const wrapperWidth = document.querySelector('.slider-wrapper').offsetWidth;
+
+    const offset =
+        wrapperWidth / 2 -
+        slideWidth / 2 -
+        slides[indeex].offsetLeft;
+
+    document.getElementById('track').style.transform =
+        `translateX(${offset}px)`;
+}
+
+function move(step){
+    indeex += step;
+    if(indeex < 0) indeex = slides.length - 1;
+    if(indeex >= slides.length) indeex = 0;
+    update();
+}
+
+slides.forEach((slide,i)=>{
+    slide.addEventListener('click',()=>{
+        indeex = i;
+        update();
+    });
+});
+let openedCard = null;
+
+  function toggleCard(id) {
+    const content = document.getElementById(`content-${id}`);
+    const arrow = document.getElementById(`arrow-${id}`);
+    const headerTitle = document.getElementById(`headerTitle-${id}`);
+    const contentTitle = document.getElementById(`contentTitle-${id}`);
+
+    if (openedCard === id) {
+      content.classList.add('hidden');
+      arrow.classList.remove('rotate-180');
+      headerTitle.classList.remove('hidden');
+      contentTitle.classList.add('hidden');
+      openedCard = null;
+      return;
+    }
+
+    document.querySelectorAll('.accordion-content').forEach(c =>
+      c.classList.add('hidden')
+    );
+
+    document.querySelectorAll('[id^="arrow-"]').forEach(a =>
+      a.classList.remove('rotate-180')
+    );
+
+    document.querySelectorAll('[id^="headerTitle-"]').forEach(t =>
+      t.classList.remove('hidden')
+    );
+
+    document.querySelectorAll('[id^="contentTitle-"]').forEach(t =>
+      t.classList.add('hidden')
+    );
+
+    content.classList.remove('hidden');
+    arrow.classList.add('rotate-180');
+    headerTitle.classList.add('hidden');
+    contentTitle.classList.remove('hidden');
+
+    openedCard = id;
+  }
+const form = document.querySelector(".join-form");
+const modal = document.getElementById("modal");
+
+form.addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  document.getElementById("mName").textContent =
+    document.getElementById("userName").value;
+
+  document.getElementById("mDept").textContent =
+    document.getElementById("department").value;
+
+  document.getElementById("mSection").textContent =
+    document.getElementById("section").value;
+
+  modal.style.display = "flex";
+});
+
+function closeModal() {
+  modal.style.display = "none";
+}
+</script>
+
+
+
+<script>
+  const text = "Moments Are Made";
+  const typingElement = document.getElementById("typing");
+  let index = 0;
+
+  function type() {
+    if (index < text.length) {
+      typingElement.textContent += text[index];
+      index++;
+      setTimeout(type, 150); 
+    }
+  }
+
+  window.addEventListener("load", type);
+</script>
+
+
+
+
+</script>
+<script defer>
+  const navbar = document.getElementById("navbar");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 10) {
+      navbar.classList.add("bg-[#0d1117]/90", "backdrop-blur-sm");
+    } else {
+     navbar.classList.remove("bg-[#0d1117]/90", "backdrop-blur-sm");
+    }
+  });
+</script>
+
+
+
+
+
+
+
+<script>
+    const allOpenBtns = document.querySelectorAll('.openBtn');
+    const formPopup = document.getElementById('popup');
+    const formBlur = document.getElementById('blurBg');
+    const formClose = document.getElementById('closeBtn');
+
+    const handleOpen = () => {
+        formPopup.classList.remove('hidden');
+        formBlur.classList.remove('hidden');
+        document.body.style.overflow = 'hidden'; 
+    };
+
+   
+    const handleClose = () => {
+        formPopup.classList.add('hidden');
+        formBlur.classList.add('hidden');
+        document.body.style.overflow = 'auto'; 
+    };
+
+    allOpenBtns.forEach(button => {
+        button.addEventListener('click', (e) => {
+            e.preventDefault();
+            handleOpen();
+        });
+    });
+
+    formClose.addEventListener('click', handleClose);
+    formBlur.addEventListener('click', handleClose);
+</script>
+</body>
+</html>

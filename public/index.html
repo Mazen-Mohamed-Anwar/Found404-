@@ -1,0 +1,981 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="dist/output.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="icon" sizes="32x32" type="image/png" href="src/gallery/p26.png">
+    
+    
+    <title>FOUND 404!</title>
+    
+  </head>
+<body class="bg-gradient-to-r from-gray-900/100 via-black to-gray-800/100">
+
+
+
+    
+
+ <section  class="md:h-screen h-[920px] animate-pop pt-10 bg-gradient-to-br from-black via-slate-900 to-gray-900 text-white">
+ <canvas id="confettiCanvas" class="absolute top-0 left-0 w-full h-full pointer-events-none"></canvas>
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 px-5 py-2 md:py-0 ">
+
+
+    <div class="flex items-center justify-between">
+
+      <button id="menu-btn" class="md:hidden text-white text-3xl">
+        ☰
+      </button>
+
+      <div class="flex items-center">
+
+ 
+  <div class="absolute  left-1/2 -translate-x-1/2 md:static md:mt-0 md:translate-x-0">
+    <img src="p2.png" alt="logo" class="w-12 h-12 md:w-[70px] md:h-[75px] object-contain"/>
+  </div>
+
+  
+  <div class="hidden md:flex ml-2 space-x-9 items-center">
+
+    <a href="#" class="hover:text-slate-400 text-white">Home</a>
+
+    
+<div class="relative group inline-block">
+  <button class="px-4 py-2  text-white rounded-lg">
+    Clubs
+     <span>⮟</span>
+  </button>
+
+  <div class="
+    absolute left-0 top-full 
+    hidden 
+    group-hover:block 
+    hover:block
+    bg-white text-black 
+    w-48 p-3 rounded-xl shadow-xl
+  ">
+    <a href="IT_Club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black">IT Club</a>
+    <a href="e-club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black">E_Club</a>
+     <a href="MT_Club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black">MT_Club</a>
+  </div>
+</div>
+<a href="Trips.html" class="hover:text-slate-400 text-white">Trips</a>
+    <a href="Events.html" class="hover:text-slate-400 text-white">Events</a>
+     <a href="Competition.html" class="hover:text-slate-400 text-white">Competition</a>
+    <a href="About_us.html" class="hover:text-slate-400 text-white">About us</a>
+  
+
+  </div>
+</div>
+
+
+       
+     
+      <div class="flex items-center space-x-4">
+
+        
+        <div class="hidden md:flex relative">
+          <input type="text" placeholder="Search or jump to..."class="w-[320px] h-8 bg-[#1f2937] text-white placeholder-gray-400 rounded-md pl-10 pr-12 py-2 border border-gray-200 focus:border-gray-500 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          />
+
+          <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
+               width="18" height="18" fill="currentColor"
+               viewBox="0 0 24 24">
+            <path d="M10 2a8 8 0 105.293 14.293l4.707 4.707
+                     1.414-1.414-4.707-4.707A8 8 0 0010 2z"/>
+          </svg>
+
+          <span class="absolute right-3 top-1/2 -translate-y-1/2
+                       border border-gray-500 text-gray-400 text-sm
+                       px-2 rounded">
+            /
+          </span>
+        </div>
+
+       
+        <a href="#"
+           class="text-sm text-gray-300 h-8 px-4 flex items-center justify-center
+          md:mt-0
+           md:border-0
+                  border border-white rounded-md hover:text-slate-400 
+                  hover:border-slate-400 transition">
+          Sign in
+        </a>
+
+        <a href="#"
+           class="hidden md:flex text-sm h-8 px-3 items-center justify-center 
+                  rounded-md border border-white hover:text-slate-400 
+                  hover:border-slate-400">
+          Sign up
+        </a>
+
+      </div>
+    </div>
+
+    
+    <div id="mobile-menu"class="hidden md:hidden flex flex-col bg-[#1f1f40] mt-7 p-4 rounded-md space-y-3">
+      <a href="#" class="hover:text-slate-400 text-white">Home</a>
+      
+       <a href="IT_Club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black">IT Club</a>
+    <a href="e-club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black">E_Club</a>
+     <a href="MT_Club.html" class="block px-3 py-2 rounded hover:bg-gray-100 text-black">MT_Club</a>
+    
+      <a href="Trips.html" class="hover:text-slate-400 text-white">Trips</a>
+    <a href="Events.html" class="hover:text-slate-400 text-white">Events</a>
+     <a href="Competition.html" class="hover:text-slate-400 text-white">Competition</a>
+    <a href="About_us.html" class="hover:text-slate-400 text-white">About us</a>
+  
+      <hr class="border-gray-400">
+
+      <a href="#" class="hover:text-slate-400">Sign up</a>
+    </div>
+
+  </nav>
+
+
+
+  
+
+  <div class="  flex flex-col-reverse md:flex-row my-10  items-center md:space-x-9">
+     <div class="md:w-1/2  md:ml-[70px]   ">
+
+      
+    <h1 class="text-5xl  md:text-7xl font-extrabold md:text-left text-center text-white">
+      Discover <span id="typing" class="text-yellow-300"></span><span class="blinking-cursor">|</span>
+    </h1>
+  
+
+
+
+<style>
+  .blinking-cursor {
+    display: inline-block;
+    width: 1px;
+    background-color: white;
+    opacity: 0;
+    margin-left: 2px;
+  }
+
+  @keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+  }
+</style>
+
+
+
+      <p class="mt-9 text-lg text-gray-300 md:text-left text-center leading-relaxed ">
+        A dedicated space for all concerts and student activities at Borg El Arab Technological University, bringing you closer to every event, every experience, and every memory created on campus.
+      </p>
+
+<div class="flex justify-center mt-6 md:justify-start">
+  <button class="px-6 py-3 bg-yellow-300 text-black text-2xl font-semibold rounded-md hover:bg-yellow-400 transition">
+    Get Started
+  </button>
+</div>
+    </div>
+
+<div class="md:w-1/2 flex items-center justify-center   md:mt-0">
+  <img 
+    src="src/gallery/batu5.png" 
+    alt="BATU image" 
+    class="md:object-contain md:w-full md:max-w-[500px]  w-[300px] h-[300px] md:h-[600px]" 
+  />
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<div class="flex justify-center flex-col-reverse md:flex-row md:h-[150px] h-[350px] border-y md:space-x-11 border-[#333] items-center" style="background-color: #00000042;">
+
+  <h2 class="text-4xl font-bold text-white mt-8  md:my-8">
+    <span class="counter" data-target="2">0</span> Faculties
+  </h2>
+
+  <h2 class="text-4xl font-bold text-white mt-8 md:mt-0 md:pl-[90px]">
+    <span class="counter" data-target="9">0</span> Programs
+  </h2>
+
+  <h2 class="text-4xl font-bold text-white   md:pl-[90px]">
+    <span class="counter" data-target="5000">0</span> Students
+  </h2>
+
+</div>
+ 
+
+
+
+
+
+
+<div class=" md:flex-row h-auto  mt-20  mb-20 items-center" >
+
+  <h1 class="md:text-7xl text-6xl font-bold text-center mb-20 text-white">Platform <span class="text-yellow-300">Features</span> </h1>
+
+ <div class="flex justify-around flex-col md:flex-row items-center   mt-10 ">
+<div class="h-[250px] w-[400px] bg-white/10 backdrop-blur-md border hover:bg-white/5  border-white/10 rounded-xl shadow-lg  transition">
+  <img src="src/icons/problem-solving (1).png" alt="logo" class="w-12 h-12 md:w-[70px] ml-[10px]  mt-3 md:h-[60px] "/>
+  
+  <h2 class="text-2xl font-bold text-white mt-2  pl-[20px]">
+    Wide Variety of Campus Activities
+  </h2>
+
+<p class="  text-gray-400 mt-2  px-[20px]">
+    Clubs, trips, talents, workshops, educational seminars, and more — all organized in one place.
+</p>
+
+</div>
+<div class="h-[250px] w-[400px] bg-white/10 backdrop-blur-md border mt-5 hover:bg-white/5  border-white/10 rounded-xl shadow-lg  transition">
+  
+   <img src="src/icons/marketing-plan (1).png" alt="logo" class="w-12 h-12 md:w-[60px] ml-[20px]  mt-3 md:h-[60px] "/>
+
+  <h2 class="text-2xl font-bold text-white mt-2 pl-[20px]">
+    Up-to-Date Events
+  </h2>
+  <p class="  text-gray-400 mt-2  px-[20px]">
+    Stay updated with the latest activities, including event dates, locations, and participation details.
+</p>
+</div>
+<div class="h-[250px] w-[400px] bg-white/10 backdrop-blur-md border mt-5 hover:bg-white/5  border-white/10 rounded-xl shadow-lg  transition">
+  
+   <img src="src/icons/customer-reviews (1).png" alt="logo" class="w-12 h-12 md:w-[60px] ml-[20px]  mt-3 md:h-[60px] "/>
+  
+  <h2 class="text-2xl font-bold text-white mt-2  pl-[20px]">
+   Easy Club Enrollment
+  </h2>
+
+  <p class="  text-gray-400 mt-2  px-[20px]">
+    A simple join request form that makes it effortless for students to join any club they’re interested in.
+</p>
+
+</div>
+
+ </div>
+<div class="flex justify-around flex-col md:flex-row items-center   mt-5 ">
+
+<div class="h-[250px] w-[400px] bg-white/10 backdrop-blur-md border  hover:bg-white/5  border-white/10 rounded-xl shadow-lg  transition">
+  
+   <img src="src/icons/images.png" alt="logo" class="w-12 h-12 md:w-[60px] ml-[20px]  mt-3 md:h-[60px] "/>
+  
+  <h2 class="text-2xl font-bold text-white mt-2  pl-[20px]">
+    Interactive Photo Gallery
+  </h2>
+
+  <p class="  text-gray-400 mt-2  px-[20px]">
+   A rich gallery that showcases photos from trips and events, with a lightbox feature for a better viewing experience.
+</p>
+
+
+</div>
+<div class="h-[250px] w-[400px] bg-white/10 backdrop-blur-md border mt-5 hover:bg-white/5  border-white/10 rounded-xl shadow-lg  transition">
+  
+   <img src="src/icons/magic-wand.png" alt="logo" class="w-12 h-12 md:w-[50px] ml-[20px]  mt-3 md:h-[50px] "/>
+  
+  <h2 class="text-2xl font-bold text-white mt-3  pl-[20px]">
+    Create Your Own Club
+  </h2>
+
+  <p class="  text-gray-400 mt-2  px-[20px]">
+    Students can submit proposals and create new clubs easily through a dedicated “Create Club” page.
+</p>
+
+
+</div>
+<div class="h-[250px] w-[400px] bg-white/10 backdrop-blur-md border mt-5 hover:bg-white/5  border-white/10 rounded-xl shadow-lg  transition">
+  
+   <img src="src/icons/friends.png" alt="logo" class="w-12 h-12 md:w-[60px] ml-[20px]  mt-3 md:h-[60px] "/>
+  
+  <h2 class="text-2xl font-bold text-white mt-2  pl-[20px]">
+    User-Friendly Interface
+  </h2>
+
+  <p class="  text-gray-400 mt-2   px-[20px]">
+    A clean, simple, and intuitive design that helps students quickly find any activity or club.
+</p>
+
+
+</div>
+ </div>
+   
+</div>
+
+<hr class="bg-white m-10 "/>
+
+<div class="  flex flex-col  mt-20  items-center" >
+<h1 class="md:text-7xl text-3xl font-bold text-center mb-10 text-white"><span class="text-yellow-300">Stay in the Picture… </span> See What’s New!  </h1>
+<p class="md:text-xl text-md font-medium text-center mb-20 text-gray-300 px-10 md:px-20">Explore the latest photos from trips, events, talents, and activities organized by the college.
+Stay updated with every special moment and be part of the full student experience in every event.</p>
+</div>
+
+  
+
+
+<div  class=" h-[750px]  mx-[30px]   bg-black/40 backdrop-blur-md border rounded-2xl   border-white/10" >
+<div class="overflow-y-scroll h-[650px]   custom-scroll m-5">
+
+
+
+
+ 
+<div class="flex justify-between flex-col mr-5 md:flex-row md:space-y-0  space-y-5 md:space-x-9" >
+
+<div class=" md:w-3/4  h-[350px]  border-white/10 rounded-md shadow-lg  transition">
+ 
+  <img src="src/gallery/whh1.jpg" alt="logo" class="w-full rounded-md h-full   cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+   
+  
+
+</div>
+<div class="md:w-1/2  h-[350px]   border-white/10 rounded-md shadow-lg  transition">
+  <img src="src/gallery/ma.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+</div>
+
+  </div>
+
+<script>
+  function openLightbox(src) {
+    document.getElementById("lightbox").classList.remove("hidden");
+    document.getElementById("lightbox").classList.add("flex");
+    document.getElementById("lightbox-img").src = src;
+  }
+
+  function closeLightbox() {
+    document.getElementById("lightbox").classList.add("hidden");
+    document.getElementById("lightbox").classList.remove("flex");
+  }
+</script>
+
+
+ 
+<div class="flex justify-between mt-5 flex-col mr-5 md:flex-row md:space-y-0  space-y-5 md:space-x-9" >
+
+<div class=" md:w-1/2  h-[350px]  border-white/10 rounded-md shadow-lg  transition">
+ <img src="src/gallery/bo.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+</div>
+
+<div class=" md:w-1/2  h-[350px]   rounded-md shadow-lg  transition">
+ <img src="src/gallery/fa.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+
+</div>
+
+<div class=" md:w-1/2  h-[350px]   rounded-md shadow-lg  transition">
+  <img src="src/gallery/n.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+</div>
+
+  </div>
+  
+
+
+
+
+<div class="flex justify-between mt-5 flex-col mr-5 md:flex-row md:space-y-0  space-y-5 md:space-x-9" >
+
+<div class=" md:w-1/2  h-[300px]  rounded-md shadow-lg  transition">
+  <img src="src/gallery/wbs.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+
+</div>
+<div class=" md:w-1/2  h-[300px]   rounded-md shadow-lg  transition">
+ <img src="src/gallery/br.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+
+</div>
+
+
+<div class=" md:w-1/2  h-[300px]  rounded-md shadow-lg  transition">
+ <img src="src/gallery/596814534_822710160601811_3626056286599759095_n.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+  
+</div>
+
+
+
+
+<div class=" md:w-1/2  h-[300px]  rounded-md shadow-lg  transition">
+  <img src="src/gallery/sa1.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+</div>
+
+  </div>
+
+
+
+
+  <div class="flex flex-col mt-5  mr-5 md:flex-row md:space-y-0  space-y-5 md:space-x-9" >
+
+<div class=" md:w-1/2  h-[350px] rounded-md shadow-lg  transition">
+ <img src="src/gallery/ne8.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+
+</div>
+<div class=" md:w-1/2  h-[350px] rounded-md shadow-lg  transition">
+  <img src="src/gallery/ne7.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+
+</div>
+
+<div class=" md:w-3/4  h-[350px]  rounded-md shadow-lg  transition">
+ <img src="src/gallery/ne5.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+</div>
+
+  </div>
+
+
+
+
+
+
+  <div class="flex justify-between mt-5 flex-col mr-5 md:flex-row md:space-y-0  space-y-5 md:space-x-9" >
+
+<div class=" md:w-1/2  h-[350px] rounded-md shadow-lg  transition">
+ <img src="src/gallery/ne4.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+
+</div>
+<div class=" md:w-1/2  h-[350px] rounded-md shadow-lg  transition">
+  <img src="src/gallery/ne3.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+
+</div>
+
+<div class=" md:w-3/4  h-[350px]  rounded-md shadow-lg  transition">
+ <img src="src/gallery/ne2.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+</div>
+
+  </div>
+
+
+
+  
+<div class="flex justify-between mt-5 flex-col mr-5 md:flex-row md:space-y-0  space-y-5 md:space-x-9" >
+
+<div class=" md:w-1/2  h-[300px] rounded-md shadow-lg  transition">
+  <img src="src/gallery/ne13.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+
+</div>
+<div class=" md:w-1/2  h-[300px] rounded-md shadow-lg  transition">
+ <img src="src/gallery/ne11.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+
+</div>
+
+
+<div class=" md:w-1/2  h-[300px]  rounded-md shadow-lg  transition">
+ <img src="src/gallery/ne10.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+  
+</div>
+
+
+
+
+<div class=" md:w-1/2  h-[300px]  rounded-md shadow-lg  transition">
+  <img src="src/gallery/nne6.jpg" alt="logo" class="w-full rounded-md h-full cursor-pointer hover:scale-95 duration-300  " onclick="openLightbox(this.src)"/>
+</div>
+
+  </div>
+
+<div id="lightbox"
+     class="fixed inset-0 bg-black bg-opacity-80 hidden justify-center items-center z-50"
+     onclick="closeLightbox()">
+
+  <img id="lightbox-img"
+       class="max-w-[80%] max-h-[80%] rounded-lg shadow-xl">
+</div>
+
+ </div></div>
+
+
+
+
+
+
+<div class="bg-black/40 border-y border-[#333] px-10 mt-32 py-10">
+  <div class="flex flex-col md:flex-row justify-between items-center gap-10">
+
+    <div class="flex flex-col items-center">
+      <span class="text-4xl font-bold text-white">+2</span>
+      <span class="text-3xl font-bold text-white">Student Clubs</span>
+    </div>
+
+    <hr class="w-full md:w-px md:h-[80px] bg-white/20 my-6 md:my-0">
+
+    <div class="flex flex-col items-center">
+      <span class="text-4xl font-bold text-white">+35</span>
+      <span class="text-3xl font-bold text-white">Events Organized</span>
+    </div>
+
+    <hr class="w-full md:w-px md:h-[80px] bg-white/20 my-6 md:my-0">
+
+    <div class="flex flex-col items-center">
+      <span class="text-4xl font-bold text-white">+500</span>
+      <span class="text-3xl font-bold text-white">Participating Students</span>
+    </div>
+
+    <hr class="w-full md:w-px md:h-[80px] bg-white/20 my-6 md:my-0">
+
+    <div class="flex flex-col items-center">
+      <span class="text-4xl font-bold text-white">+40</span>
+      <span class="text-3xl font-bold text-white">Featured Talents</span>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="flex  flex-col-reverse  md:flex-row-reverse  border border-gray-700 mt-10 mx-32 rounded-lg overflow-hidden bg-black/30">
+
+
+  <div class="flex w-full justify-between items-center px-6 cursor-pointer " onclick="toggleClub(this)">
+      <h2 class="text-3xl justify-start my-5 md:my-8 font-semibold text-white" id="hs">IT Club</h2>
+
+      <span class="text-white justify-end flex-row  text-2xl transition-transform duration-300 rotate-0">
+        ⮟
+      </span>
+  </div>
+
+
+
+
+
+  
+  <div class="max-h-0   overflow-hidden transition-all duration-500 club-content" id="hd" style="display:none">
+
+    <div class="flex flex-col md:flex-row gap-6 ">
+      <img src="src/gallery/it club.jpg" alt="IT Club Image" class="w-full md:w-1/4 h-full   md:rounded-l-lg shadow-lg">
+
+      <div class="flex flex-col md:flex-col mx-3  ">
+      <h2 class="text-3xl justify-start mb-5  md:mt-5 font-semibold text-white" id="hs">IT Club</h2>
+      <p class="text-white md:w-full  items-center leading-loose">
+    The IT Club at Borg Al-Arab University is a student community dedicated to developing students’ skills in various technology fields. The club includes several committees, such as the Media Committee for design,the Organization Committee for events, and the Technical Support Committee for web development, applications, networks, and tech competitions. The club provides a practical environment that encourages learning, creativity, and teamwork.
+</p></div>
+
+    </div>
+  </div>
+</div>
+
+
+
+<div class="flex  flex-col-reverse  md:flex-row-reverse  border border-gray-700 mt-10 mx-32 rounded-lg overflow-hidden bg-black/30">
+
+  <div class="flex w-full justify-between items-center px-6 cursor-pointer " onclick="toggleClub(this)">
+      <h2 class="text-3xl justify-start my-5 md:my-8 font-semibold text-white" id="hs">MT Club</h2>
+
+      <span class="text-white justify-end flex-row  text-2xl transition-transform duration-300 rotate-0">
+        ⮟
+      </span>
+  </div>
+
+
+
+
+
+  <div class="max-h-0   overflow-hidden transition-all duration-500 club-content" id="hd" style="display:none">
+
+    <div class="flex flex-col md:flex-row  gap-6 ">
+      <img src="src/gallery/MT club.png" alt="MT Club Image" class="w-full md:w-1/4 h-full   md:rounded-l-lg shadow-lg">
+
+      <div class="flex flex-col md:flex-col mx-3  ">
+      <h2 class="text-4xl justify-start md:mt-5 font-semibold text-white" id="hs">MT Club</h2>
+      <p class="text-white md:w-full  items-center leading-loose">
+     
+We are MT Club, the first health-focused club at the Faculty of Health Technology, Borg Al-Arab University. Our mission is to combine volunteering with teamwork while developing students’ skills, both on campus and beyond. We have participated in many events and initiatives, such as the Tamkeen Campaign for Disability Awareness, proving that volunteering not only supports others but also benefits the community.
+</p></div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="flex  flex-col-reverse  md:flex-row-reverse  border border-gray-700 mt-10 mx-32 rounded-lg overflow-hidden bg-black/30">
+
+  <div class="flex w-full justify-between items-center px-6 cursor-pointer " onclick="toggleClub(this)">
+      <h2 class="text-4xl justify-start my-5 md:my-8 font-semibold text-white" id="hs">E-Club</h2>
+
+      <span class="text-white justify-end flex-row  text-2xl transition-transform duration-300 rotate-0">
+        ⮟
+      </span>
+  </div>
+
+
+
+
+
+  <div class="max-h-0   overflow-hidden transition-all duration-500 club-content" id="hd" style="display:none">
+
+    <div class="flex flex-col md:flex-row gap-6 ">
+      <img src="src/gallery/e-club.jpg" alt="E-Club Image" class="w-full md:w-1/4 h-full   md:rounded-l-lg shadow-lg">
+
+      <div class="flex flex-col md:flex-col mx-3  ">
+      <h2 class="text-4xl justify-start mb-5  md:mt-5 font-semibold text-white" id="hs">E-Club</h2>
+      <p class="text-white md:w-full  items-center leading-loose">
+    The Entrepreneurship Club (E-Club) at Borg Al-Arab University of Technology supports innovators and trains students in entrepreneurship. In collaboration with the Academy of Scientific Research and Technology, the club helps students develop their ideas and turn them into startups, providing an inspiring environment for creativity and innovation.
+</p></div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<script>
+function toggleClub(header) {
+  const content = header.nextElementSibling;
+  const arrow = header.querySelector("span");
+  const title = header.querySelector("h2");
+
+  if (content.style.maxHeight && content.style.maxHeight !== "0px") {
+
+    content.style.maxHeight = "0px";
+    arrow.style.transform = "rotate(0deg)";
+
+    setTimeout(() => {
+      title.style.opacity = "1";
+      title.style.visibility = "visible";
+      content.style.display = "none";
+    }, 500); 
+  } 
+
+
+  else {
+
+    content.style.display = "block";
+
+    title.style.opacity = "0";
+    title.style.visibility = "hidden";
+
+    setTimeout(() => {
+      content.style.maxHeight = content.scrollHeight + "px";
+    }, 10);
+
+    arrow.style.transform = "rotate(180deg)";
+  }
+}
+
+</script>
+
+
+
+
+
+<footer class="bg-[#0d1117]/90 border-t-8 border-t-zinc-300 backdrop-blur-sm text-white py-8 mt-24">
+
+
+<div class=" mx-auto flex flex-col  items-center  md:mb-8 md:flex-row text-white  px-10 py-1 ">
+
+  <div class=" flex flex-col items-center justify-between ">
+    
+    <div  class="flex flex-row items-center justify-between " >
+    <img src="p2.png" alt="logo" class="w-[75px] h-[75px] md:w-[100px] md:h-[100px] object-contain"/>
+    <h1 class="text-3xl md:text-4xl font-bold ">Found <span class="text-red-600 hover:text-yellow-300">404!</span></h1>
+  </div>
+ 
+  
+  </div>
+  <div class="flex justify-center fle items-center md:mt-0 mt-5 w-full space-x-8 md:space-x-32 md:w-[60%]" >
+<div class="flex flex-col  space-y-8">
+
+   <a href="index.html" class="text-md text-center text-gray-400 hover:text-yellow-300">Home</a>
+   <a href="IT_Club.html" class="text-md text-center text-gray-400 hover:text-yellow-300">IT Club</a>
+
+</div>
+
+<div class="flex flex-col space-y-8">
+
+  <a href="e-club.html" class="text-md text-center text-gray-400 hover:text-yellow-300">E-Club</a>
+    <a href="MT_Club.html" class="text-md text-center text-gray-400 hover:text-yellow-300">MT Club</a>
+
+</div>
+
+<div class="flex flex-col space-y-8">
+
+   <a href="Events.html" class="text-md text-center text-gray-400 hover:text-yellow-300">Event</a>
+  <a href="Trips.html" class="text-md text-center text-gray-400 hover:text-yellow-300">Trips</a>
+
+  
+  </div>
+
+  <div class="flex flex-col space-y-8">
+
+
+   <a href="Competition.html" class="text-md text-center text-gray-400 hover:text-yellow-300">Competition</a>
+    <a href="About_us.html" class="text-md text-center text-gray-400 hover:text-yellow-300">About us</a>
+  
+  </div>
+    
+  </div>
+
+
+
+ 
+ <div class="flex flex-col items-center mt-8 justify-center space-y-8">
+<ul class="wrapper">
+  <li class="icon facebook">
+    <a href="https://facebook.com/yourpage" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 320 512" height="1.2em" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path>
+      </svg>
+    </a>
+  </li>
+
+  <li class="icon twitter">
+    <a href="https://twitter.com/yourhandle" target="_blank" rel="noopener noreferrer">
+      <svg height="1.8em" fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+        <path d="M42,12.429c-1.323,0.586-2.746,0.977-4.247,1.162c1.526-0.906,2.7-2.351,3.251-4.058c-1.428,0.837-3.01,1.452-4.693,1.776C34.967,9.884,33.05,9,30.926,9c-4.08,0-7.387,3.278-7.387,7.32c0,0.572,0.067,1.129,0.193,1.67c-6.138-0.308-11.582-3.226-15.224-7.654c-0.64,1.082-1,2.349-1,3.686c0,2.541,1.301,4.778,3.285,6.096c-1.211-0.037-2.351-0.374-3.349-0.914c0,0.022,0,0.055,0,0.086c0,3.551,2.547,6.508,5.923,7.181c-0.617,0.169-1.269,0.263-1.941,0.263c-0.477,0-0.942-0.054-1.392-0.135c0.94,2.902,3.667,5.023,6.898,5.086c-2.528,1.96-5.712,3.134-9.174,3.134c-0.598,0-1.183-0.034-1.761-0.104C9.268,36.786,13.152,38,17.321,38c13.585,0,21.017-11.156,21.017-20.834c0-0.317-0.01-0.633-0.025-0.945C39.763,15.197,41.013,13.905,42,12.429"></path>
+      </svg>
+    </a>
+  </li>
+
+  <li class="icon instagram">
+    <a href="https://batechu.com/blog" target="_blank" rel="noopener noreferrer">
+      <svg xmlns="http://www.w3.org/2000/svg" height="1.2em" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+        <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+      </svg>
+    </a>
+  </li>
+</ul>
+
+
+  </div>
+  
+
+
+
+</div>
+
+
+
+
+  <div class="container mx-auto  text-center text-gray-400">
+    <p class="text-sm md:text-lg"> 2026 Borg Al Arab Technological University. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+
+
+
+<style>
+@keyframes marquee {
+  0%   { transform: translateX(100%); }  
+  100% { transform: translateX(-100%); }  
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite; 
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 10px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: #eeeeee67;
+  border-radius: 10px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #FDE047; 
+  border-radius: 10px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4338ca;
+}
+</style>
+
+
+
+<style>
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 90px;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+  
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  color: #000;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .twitter:hover,
+.wrapper .twitter:hover .tooltip::before {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+
+</style>
+
+
+
+<script>
+  const text = "University Events";
+  const typingElement = document.getElementById("typing");
+  let index = 0;
+
+  function type() {
+    if (index < text.length) {
+      typingElement.textContent += text[index];
+      index++;
+      setTimeout(type, 150); 
+    }
+  }
+
+  window.addEventListener("load", type);
+</script>
+
+
+
+<script>
+  const counters = document.querySelectorAll('.counter');
+
+  counters.forEach(counter => {
+    const updateCount = () => {
+      const target = +counter.getAttribute('data-target');
+      let count = +counter.innerText;
+
+      const speed = 10; 
+      const inc = Math.ceil(target / speed);
+
+      if (count < target) {
+        counter.innerText = count + inc;
+        setTimeout(updateCount, 100);
+      } else {
+        counter.innerText = target.toLocaleString();
+      }
+    };
+
+    updateCount();
+  });
+</script>
+
+<script>
+ window.addEventListener('load', () => {
+  const canvas = document.getElementById('confettiCanvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  const confettiCount = 150;
+  const confetti = [];
+
+  for(let i=0; i<confettiCount; i++){
+    confetti.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height - canvas.height,
+      r: Math.random() * 6 + 4,
+      color: `hsl(${Math.random()*360}, 100%, 50%)`,
+      speed: Math.random() * 3 + 2,
+      tilt: Math.random() * 10 - 10
+    });
+  }
+
+  let animationId;
+  let alpha = 1; 
+
+  function draw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+
+    ctx.globalAlpha = alpha; 
+    confetti.forEach(c => {
+      ctx.beginPath();
+      ctx.fillStyle = c.color;
+      ctx.moveTo(c.x, c.y);
+      ctx.lineTo(c.x + c.r, c.y + c.r + c.tilt);
+      ctx.lineTo(c.x + c.r*2, c.y);
+      ctx.fill();
+      c.y += c.speed;
+      if(c.y > canvas.height) c.y = -10;
+    });
+    ctx.globalAlpha = 1; 
+
+    animationId = requestAnimationFrame(draw);
+  }
+
+  draw();
+
+  
+  setTimeout(() => {
+    const fadeInterval = setInterval(() => {
+      alpha -= 0.02; 
+      if(alpha <= 0){
+        alpha = 0;
+        cancelAnimationFrame(animationId);
+        canvas.style.display = 'none';
+        clearInterval(fadeInterval);
+      }
+    }, 50); 
+  }, 2000); 
+});
+
+</script>
+<script defer>
+  const navbar = document.getElementById("navbar");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 10) {
+      navbar.classList.add("bg-[#0d1117]/90", "backdrop-blur-sm");
+    } else {
+     navbar.classList.remove("bg-[#0d1117]/90", "backdrop-blur-sm");
+    }
+  });
+</script>
+
+
+<script defer>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+  </body>
+</html>
